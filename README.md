@@ -9,6 +9,12 @@ Every time a clinical AI tool ships a new version, we test it again and show wha
 
 > **About this repository:** this is a public showcase of our MVP. It holds the demo, real pilot results and an excerpt of an evidence report. The product code is private.
 
+## ▶ Watch the 2-minute demo
+
+<a href="https://youtu.be/wxIAk3rosRE"><img src="https://img.youtube.com/vi/wxIAk3rosRE/hqdefault.jpg" width="560" alt="Clinval Bench 2-minute demo video"></a>
+
+**[Watch on YouTube](https://youtu.be/wxIAk3rosRE)**
+
 ---
 
 ## The problem
